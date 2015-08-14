@@ -6,14 +6,14 @@
 1. [Left](http://gerson.io/left-substring/)
 2. [Right](http://gerson.io/right-substring/)
 3. [ContainsWithCaseIgnored](http://gerson.io/string-contains-ignoring-case/)
-4. ToByteArray
+4. [ToByteArray](http://gerson.io/string-to-bytearray/)
 5. ToByteArrayFromHexString
 
 ### object
-1. ToJson
+1. [ToJson](http://gerson.io/serialize-object-to-json/)
 
 ### int
-1. Times
+1. [Times](http://gerson.io/times-extension/)
 
 ### byte[]
 1. ToString
